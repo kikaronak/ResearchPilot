@@ -1,0 +1,16 @@
+# Core (needed for everything)
+requests>=2.31
+numpy>=1.26
+pandas>=2.1
+pypdf>=4.0
+python-docx>=1.1
+reportlab>=4.0
+openpyxl>=3.1
+psutil>=5.9
+# UI
+streamlit>=1.36
+plotly>=5.20
+# Agent orchestration (an equivalent built-in runner is used if this is missing)
+langgraph>=0.2
+# RAG (a built-in hashing embedder is used ONLY for tests/offline if this is missing)
+sentence-transformers>=3.0

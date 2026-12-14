@@ -1,0 +1,362 @@
+[
+ {
+  "id": "A1",
+  "topic": "plant leaf disease detection with deep learning",
+  "title": "MobileNet for Plant Leaf Disease Detection on Mobile Devices",
+  "year": 2021,
+  "algo": "MobileNet",
+  "dataset": "PlantVillage",
+  "accuracy": 96.3,
+  "authors": [
+   "Alex A. Researcher",
+   "Sam Q. Scholar"
+  ],
+  "doi": "10.9999/synthetic.a1",
+  "abstract": "This paper proposes a MobileNet approach for plant leaf disease detection. The main problem is that existing methods struggle with limited labelled data. Our main contribution is a reproducible MobileNet pipeline.",
+  "venue": "Synthetic Journal of Test Data"
+ },
+ {
+  "id": "A2",
+  "topic": "plant leaf disease detection with deep learning",
+  "title": "Vision Transformers for Crop Disease Classification",
+  "year": 2023,
+  "algo": "ViT",
+  "dataset": "PlantVillage",
+  "accuracy": 98.1,
+  "authors": [
+   "Alex B. Researcher",
+   "Sam Q. Scholar"
+  ],
+  "doi": "10.9999/synthetic.a2",
+  "abstract": "This paper proposes a ViT approach for plant leaf disease detection. The main problem is that existing methods struggle with limited labelled data. Our main contribution is a reproducible ViT pipeline.",
+  "venue": "Synthetic Journal of Test Data"
+ },
+ {
+  "id": "A3",
+  "topic": "plant leaf disease detection with deep learning",
+  "title": "ResNet Based Tomato Leaf Disease Recognition",
+  "year": 2020,
+  "algo": "ResNet",
+  "dataset": "PlantVillage",
+  "accuracy": 89.0,
+  "authors": [
+   "Alex C. Researcher",
+   "Sam Q. Scholar"
+  ],
+  "doi": "10.9999/synthetic.a3",
+  "abstract": "This paper proposes a ResNet approach for plant leaf disease detection. The main problem is that existing methods struggle with limited labelled data. Our main contribution is a reproducible ResNet pipeline.",
+  "venue": "Synthetic Journal of Test Data"
+ },
+ {
+  "id": "A4",
+  "topic": "plant leaf disease detection with deep learning",
+  "title": "Random Forest Classification of Wheat Rust from Leaf Images",
+  "year": 2019,
+  "algo": "Random Forest",
+  "dataset": "AgriLeaf",
+  "accuracy": 84.5,
+  "authors": [
+   "Alex D. Researcher",
+   "Sam Q. Scholar"
+  ],
+  "doi": "10.9999/synthetic.a4",
+  "abstract": "This paper proposes a Random Forest approach for plant leaf disease detection. The main problem is that existing methods struggle with limited labelled data. Our main contribution is a reproducible Random Forest pipeline.",
+  "venue": "Synthetic Journal of Test Data"
+ },
+ {
+  "id": "A5",
+  "topic": "plant leaf disease detection with deep learning",
+  "title": "SVM Approach to Grape Leaf Disease Identification",
+  "year": 2018,
+  "algo": "SVM",
+  "dataset": "AgriLeaf",
+  "accuracy": 81.2,
+  "authors": [
+   "Alex E. Researcher",
+   "Sam Q. Scholar"
+  ],
+  "doi": "10.9999/synthetic.a5",
+  "abstract": "This paper proposes a SVM approach for plant leaf disease detection. The main problem is that existing methods struggle with limited labelled data. Our main contribution is a reproducible SVM pipeline.",
+  "venue": "Synthetic Journal of Test Data"
+ },
+ {
+  "id": "A6",
+  "topic": "plant leaf disease detection with deep learning",
+  "title": "Lightweight CNN for Real-World Plant Disease Diagnosis in Fields",
+  "year": 2022,
+  "algo": "CNN",
+  "dataset": "PlantDoc",
+  "accuracy": 76.4,
+  "authors": [
+   "Alex F. Researcher",
+   "Sam Q. Scholar"
+  ],
+  "doi": "10.9999/synthetic.a6",
+  "abstract": "This paper proposes a CNN approach for plant leaf disease detection. The main problem is that existing methods struggle with limited labelled data. Our main contribution is a reproducible CNN pipeline.",
+  "venue": "Synthetic Journal of Test Data"
+ },
+ {
+  "id": "B1",
+  "topic": "sentiment analysis for low-resource african languages",
+  "title": "BERT Fine-Tuning for Sentiment Analysis in Swahili and Hausa",
+  "year": 2022,
+  "algo": "BERT",
+  "dataset": "AfriSenti",
+  "accuracy": 78.9,
+  "authors": [
+   "Alex G. Researcher",
+   "Sam Q. Scholar"
+  ],
+  "doi": "10.9999/synthetic.b1",
+  "abstract": "This paper proposes a BERT approach for sentiment analysis for low-resource african languages. The main problem is that existing methods struggle with limited labelled data. Our main contribution is a reproducible BERT pipeline.",
+  "venue": "Synthetic Journal of Test Data"
+ },
+ {
+  "id": "B2",
+  "topic": "sentiment analysis for low-resource african languages",
+  "title": "LSTM Sentiment Classification for Yoruba Social Media Text",
+  "year": 2020,
+  "algo": "LSTM",
+  "dataset": "AfriSenti",
+  "accuracy": 70.2,
+  "authors": [
+   "Alex H. Researcher",
+   "Sam Q. Scholar"
+  ],
+  "doi": "10.9999/synthetic.b2",
+  "abstract": "This paper proposes a LSTM approach for sentiment analysis for low-resource african languages. The main problem is that existing methods struggle with limited labelled data. Our main contribution is a reproducible LSTM pipeline.",
+  "venue": "Synthetic Journal of Test Data"
+ },
+ {
+  "id": "B3",
+  "topic": "sentiment analysis for low-resource african languages",
+  "title": "Transformer Models for Amharic Opinion Mining",
+  "year": 2023,
+  "algo": "Transformer",
+  "dataset": "SemEval",
+  "accuracy": 82.7,
+  "authors": [
+   "Alex I. Researcher",
+   "Sam Q. Scholar"
+  ],
+  "doi": "10.9999/synthetic.b3",
+  "abstract": "This paper proposes a Transformer approach for sentiment analysis for low-resource african languages. The main problem is that existing methods struggle with limited labelled data. Our main contribution is a reproducible Transformer pipeline.",
+  "venue": "Synthetic Journal of Test Data"
+ },
+ {
+  "id": "B4",
+  "topic": "sentiment analysis for low-resource african languages",
+  "title": "SVM Baselines for Zulu Tweet Sentiment Analysis",
+  "year": 2019,
+  "algo": "SVM",
+  "dataset": "TweetEval",
+  "accuracy": 66.8,
+  "authors": [
+   "Alex J. Researcher",
+   "Sam Q. Scholar"
+  ],
+  "doi": "10.9999/synthetic.b4",
+  "abstract": "This paper proposes a SVM approach for sentiment analysis for low-resource african languages. The main problem is that existing methods struggle with limited labelled data. Our main contribution is a reproducible SVM pipeline.",
+  "venue": "Synthetic Journal of Test Data"
+ },
+ {
+  "id": "B5",
+  "topic": "sentiment analysis for low-resource african languages",
+  "title": "XGBoost with Lexicon Features for Igbo Sentiment Analysis",
+  "year": 2021,
+  "algo": "XGBoost",
+  "dataset": "AfriSenti",
+  "accuracy": 72.4,
+  "authors": [
+   "Alex K. Researcher",
+   "Sam Q. Scholar"
+  ],
+  "doi": "10.9999/synthetic.b5",
+  "abstract": "This paper proposes a XGBoost approach for sentiment analysis for low-resource african languages. The main problem is that existing methods struggle with limited labelled data. Our main contribution is a reproducible XGBoost pipeline.",
+  "venue": "Synthetic Journal of Test Data"
+ },
+ {
+  "id": "B6",
+  "topic": "sentiment analysis for low-resource african languages",
+  "title": "Cross-Lingual Transfer for Low-Resource African Language Sentiment",
+  "year": 2024,
+  "algo": "BERT",
+  "dataset": "SemEval",
+  "accuracy": 80.1,
+  "authors": [
+   "Alex L. Researcher",
+   "Sam Q. Scholar"
+  ],
+  "doi": "10.9999/synthetic.b6",
+  "abstract": "This paper proposes a BERT approach for sentiment analysis for low-resource african languages. The main problem is that existing methods struggle with limited labelled data. Our main contribution is a reproducible BERT pipeline.",
+  "venue": "Synthetic Journal of Test Data"
+ },
+ {
+  "id": "D0",
+  "topic": "other",
+  "title": "Stock Price Forecasting with Gradient Boosting",
+  "year": 2018,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.0",
+  "abstract": "This paper studies stock price forecasting with gradient boosting and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ },
+ {
+  "id": "D1",
+  "topic": "other",
+  "title": "Protein Folding Prediction Using Attention Networks",
+  "year": 2019,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.1",
+  "abstract": "This paper studies protein folding prediction using attention networks and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ },
+ {
+  "id": "D2",
+  "topic": "other",
+  "title": "Reinforcement Learning for Warehouse Robot Navigation",
+  "year": 2020,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.2",
+  "abstract": "This paper studies reinforcement learning for warehouse robot navigation and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ },
+ {
+  "id": "D3",
+  "topic": "other",
+  "title": "Graph Neural Networks for Traffic Flow Prediction",
+  "year": 2021,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.3",
+  "abstract": "This paper studies graph neural networks for traffic flow prediction and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ },
+ {
+  "id": "D4",
+  "topic": "other",
+  "title": "Speech Recognition for Noisy Industrial Environments",
+  "year": 2022,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.4",
+  "abstract": "This paper studies speech recognition for noisy industrial environments and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ },
+ {
+  "id": "D5",
+  "topic": "other",
+  "title": "Federated Learning in Smart Grid Energy Systems",
+  "year": 2023,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.5",
+  "abstract": "This paper studies federated learning in smart grid energy systems and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ },
+ {
+  "id": "D6",
+  "topic": "other",
+  "title": "Quantum Annealing for Vehicle Routing",
+  "year": 2024,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.6",
+  "abstract": "This paper studies quantum annealing for vehicle routing and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ },
+ {
+  "id": "D7",
+  "topic": "other",
+  "title": "Medical Image Segmentation of Brain Tumours with U-Net",
+  "year": 2018,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.7",
+  "abstract": "This paper studies medical image segmentation of brain tumours with u-net and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ },
+ {
+  "id": "D8",
+  "topic": "other",
+  "title": "Recommender Systems for Online Retail Personalisation",
+  "year": 2019,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.8",
+  "abstract": "This paper studies recommender systems for online retail personalisation and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ },
+ {
+  "id": "D9",
+  "topic": "other",
+  "title": "Anomaly Detection in Network Intrusion Logs",
+  "year": 2020,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.9",
+  "abstract": "This paper studies anomaly detection in network intrusion logs and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ },
+ {
+  "id": "D10",
+  "topic": "other",
+  "title": "Machine Translation for Indo-European Languages",
+  "year": 2021,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.10",
+  "abstract": "This paper studies machine translation for indo-european languages and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ },
+ {
+  "id": "D11",
+  "topic": "other",
+  "title": "Deep Learning for Weather Nowcasting from Radar",
+  "year": 2022,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.11",
+  "abstract": "This paper studies deep learning for weather nowcasting from radar and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ },
+ {
+  "id": "D12",
+  "topic": "other",
+  "title": "Blockchain Consensus Protocol Performance Analysis",
+  "year": 2023,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.12",
+  "abstract": "This paper studies blockchain consensus protocol performance analysis and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ },
+ {
+  "id": "D13",
+  "topic": "other",
+  "title": "Crop Yield Economics under Climate Policy Scenarios",
+  "year": 2024,
+  "authors": [
+   "Pat Other"
+  ],
+  "doi": "10.8888/other.13",
+  "abstract": "This paper studies crop yield economics under climate policy scenarios and reports empirical results on a proprietary benchmark.",
+  "venue": "Other Venue"
+ }
+]

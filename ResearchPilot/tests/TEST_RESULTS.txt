@@ -1,0 +1,52 @@
+test_apa (test_components.TestCitations.test_apa) ... ok
+test_apa_sorted (test_components.TestCitations.test_apa_sorted) ... ok
+test_ieee (test_components.TestCitations.test_ieee) ... ok
+test_no_invented_fields (test_components.TestCitations.test_no_invented_fields) ... ok
+test_validate (test_components.TestCitations.test_validate) ... ok
+test_dedup (test_components.TestDedupRank.test_dedup) ... ok
+test_rank_orders_relevant_first (test_components.TestDedupRank.test_rank_orders_relevant_first) ... ok
+test_chunking_overlap_and_size (test_components.TestIngestion.test_chunking_overlap_and_size) ... ok
+test_chunks_keep_pages (test_components.TestIngestion.test_chunks_keep_pages) ... ok
+test_pdf_roundtrip_and_errors (test_components.TestIngestion.test_pdf_roundtrip_and_errors) ... EOF marker not found
+ok
+test_extract_json (test_components.TestLLMClient.test_extract_json) ... ok
+test_no_silent_cloud_fallback (test_components.TestLLMClient.test_no_silent_cloud_fallback) ... ok
+test_retry_on_bad_json (test_components.TestLLMClient.test_retry_on_bad_json) ... ok
+test_metrics (test_components.TestMisc.test_metrics) ... ok
+test_number_extraction (test_components.TestMisc.test_number_extraction) ... ok
+test_fallback_chain (test_components.TestModelSelection.test_fallback_chain) ... ok
+test_real_detection_runs (test_components.TestModelSelection.test_real_detection_runs) ... ok
+test_tiers (test_components.TestModelSelection.test_tiers) ... ok
+test_bm25 (test_components.TestRetrieval.test_bm25) ... ok
+test_dim_mismatch_rejected (test_components.TestRetrieval.test_dim_mismatch_rejected) ... ok
+test_persistence_and_delete (test_components.TestRetrieval.test_persistence_and_delete) ... ok
+test_search_and_filters (test_components.TestRetrieval.test_search_and_filters) ... ok
+test_arxiv (test_components.TestSearchParsers.test_arxiv) ... ok
+test_crossref (test_components.TestSearchParsers.test_crossref) ... ok
+test_openalex (test_components.TestSearchParsers.test_openalex) ... ok
+test_doi (test_components.TestSecurity.test_doi) ... ok
+test_filename_and_url (test_components.TestSecurity.test_filename_and_url) ... ok
+test_pdf_validation (test_components.TestSecurity.test_pdf_validation) ... ok
+test_prompt_injection (test_components.TestSecurity.test_prompt_injection) ... ok
+test_runs_30_cases_with_measured_metrics (test_pipeline.TestEvaluationFramework.test_runs_30_cases_with_measured_metrics) ... ok
+test_apa_style_report (test_pipeline.TestWorkflow.test_apa_style_report) ... ok
+test_cancellation (test_pipeline.TestWorkflow.test_cancellation) ... ok
+test_conflicting_findings_detected_with_real_numbers (test_pipeline.TestWorkflow.test_conflicting_findings_detected_with_real_numbers) ... ok
+test_end_to_end (test_pipeline.TestWorkflow.test_end_to_end) ... ok
+test_every_claim_is_traceable_and_verified (test_pipeline.TestWorkflow.test_every_claim_is_traceable_and_verified) ... ok
+test_exports (test_pipeline.TestWorkflow.test_exports) ... ok
+test_fabricated_claim_is_rejected (test_pipeline.TestWorkflow.test_fabricated_claim_is_rejected) ... ok
+test_gaps_are_linked_or_labelled (test_pipeline.TestWorkflow.test_gaps_are_linked_or_labelled) ... ok
+test_injection_flagged_and_not_obeyed (test_pipeline.TestWorkflow.test_injection_flagged_and_not_obeyed) ... ok
+test_only_topic_papers_selected (test_pipeline.TestWorkflow.test_only_topic_papers_selected) ... ok
+test_paywalled_paper_is_reported_not_faked (test_pipeline.TestWorkflow.test_paywalled_paper_is_reported_not_faked) ... ok
+test_report_strips_fabricated_reference_numbers (test_pipeline.TestWorkflow.test_report_strips_fabricated_reference_numbers) ... ok
+test_report_verifier_flags_invalid_and_uncited (test_pipeline.TestWorkflow.test_report_verifier_flags_invalid_and_uncited) ... ok
+test_restart_does_not_reindex (test_pipeline.TestWorkflow.test_restart_does_not_reindex) ... ok
+test_source_failure_is_survivable (test_pipeline.TestWorkflow.test_source_failure_is_survivable) ... ok
+test_uploads_validated_and_deduplicated (test_pipeline.TestWorkflow.test_uploads_validated_and_deduplicated) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 1.736s
+
+OK

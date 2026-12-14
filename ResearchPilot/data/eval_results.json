@@ -1,0 +1,271 @@
+{
+ "n_cases": 30,
+ "summary": {
+  "precision@5": 0.86,
+  "recall@5": 0.7167,
+  "MRR": 0.925,
+  "extraction_accuracy (all 3 fields exact)": 1.0,
+  "field_algorithm": 1.0,
+  "field_dataset": 1.0,
+  "field_accuracy_value": 1.0,
+  "evidence_faithfulness": 1.0,
+  "citation_correctness": 1.0,
+  "duplicate_detection": 1.0,
+  "report_completeness": 1.0,
+  "unsupported_claim_rate (report sentences)": 0.014,
+  "unsupported_claim_rate (extracted claims)": 0.0053,
+  "avg_workflow_latency_s": 0.0786
+ },
+ "cases": [
+  {
+   "case": "retrieval: plant leaf disease detection with deep learning",
+   "p@5": 1.0,
+   "r@5": 0.8333333333333334,
+   "rr": 1.0,
+   "top5": [
+    "A1",
+    "A3",
+    "A5",
+    "A6",
+    "A2"
+   ]
+  },
+  {
+   "case": "retrieval: crop disease classification neural network",
+   "p@5": 0.6,
+   "r@5": 0.5,
+   "rr": 1.0,
+   "top5": [
+    "A2",
+    "A4",
+    "D9",
+    "D3",
+    "A6"
+   ]
+  },
+  {
+   "case": "retrieval: detect diseases in tomato and grape leaves",
+   "p@5": 0.4,
+   "r@5": 0.3333333333333333,
+   "rr": 0.25,
+   "top5": [
+    "B1",
+    "D9",
+    "D5",
+    "A3",
+    "A5"
+   ]
+  },
+  {
+   "case": "retrieval: image based plant disease identification",
+   "p@5": 1.0,
+   "r@5": 0.8333333333333334,
+   "rr": 1.0,
+   "top5": [
+    "A5",
+    "A3",
+    "A6",
+    "A1",
+    "A2"
+   ]
+  },
+  {
+   "case": "retrieval: leaf disease recognition CNN transformer",
+   "p@5": 1.0,
+   "r@5": 0.8333333333333334,
+   "rr": 1.0,
+   "top5": [
+    "A3",
+    "A6",
+    "A5",
+    "A1",
+    "A2"
+   ]
+  },
+  {
+   "case": "retrieval: sentiment analysis for low-resource african languages",
+   "p@5": 1.0,
+   "r@5": 0.8333333333333334,
+   "rr": 1.0,
+   "top5": [
+    "B6",
+    "B5",
+    "B1",
+    "B4",
+    "B2"
+   ]
+  },
+  {
+   "case": "retrieval: opinion mining Amharic Swahili Yoruba",
+   "p@5": 0.6,
+   "r@5": 0.5,
+   "rr": 1.0,
+   "top5": [
+    "B3",
+    "B1",
+    "B2",
+    "D13",
+    "D12"
+   ]
+  },
+  {
+   "case": "retrieval: tweet sentiment classification African languages",
+   "p@5": 1.0,
+   "r@5": 0.8333333333333334,
+   "rr": 1.0,
+   "top5": [
+    "B2",
+    "B4",
+    "B6",
+    "B5",
+    "B1"
+   ]
+  },
+  {
+   "case": "retrieval: BERT sentiment low resource language",
+   "p@5": 1.0,
+   "r@5": 0.8333333333333334,
+   "rr": 1.0,
+   "top5": [
+    "B6",
+    "B1",
+    "B2",
+    "B5",
+    "B4"
+   ]
+  },
+  {
+   "case": "retrieval: cross-lingual sentiment transfer Africa",
+   "p@5": 1.0,
+   "r@5": 0.8333333333333334,
+   "rr": 1.0,
+   "top5": [
+    "B6",
+    "B2",
+    "B5",
+    "B1",
+    "B4"
+   ]
+  },
+  {
+   "case": "extraction: A1",
+   "algorithm": true,
+   "dataset": true,
+   "accuracy_value": true,
+   "all": true
+  },
+  {
+   "case": "extraction: A3",
+   "algorithm": true,
+   "dataset": true,
+   "accuracy_value": true,
+   "all": true
+  },
+  {
+   "case": "extraction: A6",
+   "algorithm": true,
+   "dataset": true,
+   "accuracy_value": true,
+   "all": true
+  },
+  {
+   "case": "extraction: A2",
+   "algorithm": true,
+   "dataset": true,
+   "accuracy_value": true,
+   "all": true
+  },
+  {
+   "case": "extraction: A4",
+   "algorithm": true,
+   "dataset": true,
+   "accuracy_value": true,
+   "all": true
+  },
+  {
+   "case": "extraction: B6",
+   "algorithm": true,
+   "dataset": true,
+   "accuracy_value": true,
+   "all": true
+  },
+  {
+   "case": "faithfulness: genuine quote #1",
+   "expected": true,
+   "got": true
+  },
+  {
+   "case": "faithfulness: genuine quote #2",
+   "expected": true,
+   "got": true
+  },
+  {
+   "case": "faithfulness: genuine quote #3",
+   "expected": true,
+   "got": true
+  },
+  {
+   "case": "faithfulness: fabricated number",
+   "expected": false,
+   "got": false
+  },
+  {
+   "case": "faithfulness: fabricated sentence",
+   "expected": false,
+   "got": false
+  },
+  {
+   "case": "citation: complete reference valid",
+   "expected": true,
+   "got": true
+  },
+  {
+   "case": "citation: empty reference rejected",
+   "expected": false,
+   "got": false
+  },
+  {
+   "case": "citation: out-of-range [99] flagged invalid",
+   "expected": true,
+   "got": true
+  },
+  {
+   "case": "citation: uncited factual sentence flagged",
+   "expected": true,
+   "got": true
+  },
+  {
+   "case": "duplicate: same DOI, different title text",
+   "expected": true,
+   "got": true
+  },
+  {
+   "case": "duplicate: near-identical title, no DOI",
+   "expected": true,
+   "got": true
+  },
+  {
+   "case": "duplicate: different papers",
+   "expected": false,
+   "got": false
+  },
+  {
+   "case": "report: plant leaf disease detection w",
+   "complete": true,
+   "refs_match_papers": true,
+   "unsupported_rate": 0.014,
+   "latency_s": 0.07778525352478027
+  },
+  {
+   "case": "report: sentiment analysis for low-res",
+   "complete": true,
+   "refs_match_papers": true,
+   "unsupported_rate": 0.014,
+   "latency_s": 0.07946205139160156
+  }
+ ],
+ "llm": "extractive-rules (not an LLM)",
+ "embedder": "hashing-fallback (lexical) [sentence-transformers unavailable: ModuleNotFoundError]",
+ "data": "synthetic (fictional papers); see EVALUATION.md",
+ "timestamp": "2026-12-14 04:36:19"
+}

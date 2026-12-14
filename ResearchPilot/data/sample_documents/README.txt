@@ -1,0 +1,1 @@
+These 12 PDFs and catalog.json are FICTIONAL, template-generated papers with known ground truth, used for tests and evaluation. They are not real research. Upload any of them in the Research Workspace to try the app offline.
